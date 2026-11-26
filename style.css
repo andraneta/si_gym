@@ -1,0 +1,313 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #1e293b;
+}
+
+/* CONTAINER UTAMA */
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+/* GAMBAR KIRI */
+.login-banner {
+    width: 58%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #0b1833;
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* FORM KANAN */
+.login-form-container {
+    width: 42%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background: #ffffff;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* JUDUL */
+.login-form h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #17233f;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: #737373;
+    margin-bottom: 40px;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #263248;
+    margin-bottom: 10px;
+}
+
+/* INPUT */
+.input-box {
+    width: 100%;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #d5d9e0;
+    border-radius: 17px;
+    padding: 0 16px;
+    transition: 0.3s;
+    background: #ffffff;
+}
+
+.input-box:focus-within {
+    border-color: #2375e8;
+    box-shadow: 0 0 0 3px rgba(35, 117, 232, 0.10);
+}
+
+.input-icon {
+    width: 23px;
+    height: 23px;
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #5b8cb2;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #273449;
+}
+
+.input-box input::placeholder {
+    color: #a0a5ad;
+}
+
+/* TOMBOL TAMPIL PASSWORD */
+.show-password {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: 8px;
+}
+
+.show-password svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #7c8794;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* REMEMBER ME DAN LUPA PASSWORD */
+.form-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -3px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #777777;
+    cursor: pointer;
+}
+
+.remember input {
+    width: 17px;
+    height: 17px;
+    accent-color: #1769df;
+    cursor: pointer;
+}
+
+.forgot-password {
+    text-decoration: none;
+    color: #42688f;
+    font-weight: 600;
+}
+
+.forgot-password:hover {
+    color: #1262dc;
+    text-decoration: underline;
+}
+
+/* BUTTON LOGIN */
+.login-button {
+    width: 100%;
+    height: 57px;
+    border: none;
+    border-radius: 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    background: linear-gradient(90deg, #2879ed, #0754c5);
+    box-shadow: 0 5px 15px rgba(20, 92, 200, 0.20);
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(90deg, #1766dc, #0646a8);
+    box-shadow: 0 7px 18px rgba(20, 92, 200, 0.28);
+}
+
+/* DAFTAR */
+.register-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e7eb;
+    color: #777777;
+    font-size: 14px;
+}
+
+.register-section a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #1766d8;
+}
+
+.register-section a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 1000px) {
+    .login-banner {
+        width: 50%;
+    }
+
+    .login-form-container {
+        width: 50%;
+        padding: 35px;
+    }
+
+    .login-form h1 {
+        font-size: 32px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-banner {
+        width: 100%;
+        min-height: 280px;
+        height: 280px;
+    }
+
+    .banner-image {
+        min-height: 280px;
+        height: 280px;
+        object-position: center;
+    }
+
+    .login-form-container {
+        width: 100%;
+        min-height: auto;
+        padding: 40px 25px;
+    }
+
+    .login-form {
+        max-width: 480px;
+    }
+
+    .login-form h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        margin-bottom: 30px;
+    }
+}
+
+/* RESPONSIVE HP KECIL */
+@media (max-width: 400px) {
+    .login-form-container {
+        padding: 30px 18px;
+    }
+
+    .login-form h1 {
+        font-size: 27px;
+    }
+
+    .input-box {
+        height: 52px;
+    }
+
+    .register-section {
+        flex-wrap: wrap;
+    }
+}
